@@ -1,0 +1,13 @@
+# Session files (transient)
+agent/sessions/
+
+# Private files
+agent/auth.json
+agent/settings.json
+
+# Binary tools
+agent/bin/
+
+# Temporary files
+*.tmp
+*.log
